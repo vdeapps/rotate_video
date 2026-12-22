@@ -1,0 +1,6 @@
+# Ce script utilise uniquement la bibliothèque standard de Python.
+# Aucune dépendance pip n'est requise.
+#
+# Prérequis:
+# - Python 3.11 ou supérieur
+# - ffmpeg et ffprobe installés sur le système
